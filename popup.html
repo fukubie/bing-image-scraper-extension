@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Bing Scraper</title>
+<style>
+body {
+  background:#0f172a;
+  color:white;
+  font-family:system-ui;
+  padding:12px;
+  width:360px;
+}
+h3 { margin-bottom:8px; }
+button {
+  width:100%;
+  padding:10px;
+  margin-top:6px;
+  border:none;
+  border-radius:8px;
+  background:#2563eb;
+  color:white;
+  font-size:14px;
+}
+select, label {
+  width:100%;
+  margin-top:6px;
+  padding:6px;
+  background:#020617;
+  color:white;
+  border-radius:6px;
+}
+textarea {
+  width:100%;
+  height:180px;
+  margin-top:8px;
+  background:#020617;
+  color:#38bdf8;
+  border-radius:8px;
+  padding:8px;
+}
+.toggle {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  margin-top:6px;
+}
+</style>
+</head>
+
+<body>
+
+<h3>🖼 Bing Image Scraper</h3>
+
+<select id="resolution">
+  <option value="all">All sizes</option>
+  <option value="large">Large only</option>
+  <option value="small">Small only</option>
+  <option value="transparent">Transparent only</option>
+</select>
+
+<div class="toggle">
+  <input type="checkbox" id="excludeStock" />
+  <label for="excludeStock">Exclude stock & social media</label>
+</div>
+
+<button id="start">▶ Start Scraping</button>
+<button id="stop">⏹ Stop</button>
+<button id="copy">📋 Copy Links</button>
+
+<textarea id="output" placeholder="Image URLs will appear here..."></textarea>
+
+<script src="popup.js"></script>
+</body>
+</html>
